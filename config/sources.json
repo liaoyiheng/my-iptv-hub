@@ -1,0 +1,61 @@
+{
+  "epg_url": "https://irisimg.novelver.xyz/api/epg",
+  "logo_base": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv",
+  "max_lines_per_channel": 4,
+  "probe_mode": "smart",
+  "probe_concurrency": 40,
+  "probe_timeout_sec": 6.0,
+  "min_keep_ratio_for_strict_drop": 0.22,
+  "drop_groups": [
+    "公告",
+    "更新",
+    "说明",
+    "测试",
+    "广播",
+    "电台",
+    "音乐电台",
+    "购物"
+  ],
+  "blacklist_url_keywords": [
+    "127.0.0.1",
+    "localhost",
+    "0.0.0.0",
+    "example.com",
+    "192.168.",
+    "10.0.",
+    "notfound",
+    "expired"
+  ],
+  "sources": [
+    {
+      "name": "vbskycn-ipv4",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+      "priority": 1,
+      "trusted_cn": true
+    },
+    {
+      "name": "guovin-ipv4",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "priority": 2,
+      "trusted_cn": true
+    },
+    {
+      "name": "suxuang-ipv4",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "priority": 3,
+      "trusted_cn": true
+    },
+    {
+      "name": "vbskycn-ipv6",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.m3u",
+      "priority": 4,
+      "trusted_cn": true
+    },
+    {
+      "name": "guovin-ipv6",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+      "priority": 5,
+      "trusted_cn": true
+    }
+  ]
+}
