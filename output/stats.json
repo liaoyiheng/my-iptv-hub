@@ -1,19 +1,19 @@
 {
-  "updated_at_utc": "2026-12-29T19:56:46Z",
+  "updated_at_utc": "2026-12-30T06:12:08Z",
   "epg_url": "https://irisimg.novelver.xyz/api/epg",
-  "epg_keys": 1016,
+  "epg_keys": 1104,
   "probe_mode": "smart",
   "ipv4": {
-    "channels": 1163,
-    "lines": 2008
+    "channels": 1180,
+    "lines": 2044
   },
   "ipv6": {
     "channels": 98,
     "lines": 133
   },
   "all": {
-    "channels": 1192,
-    "lines": 2068
+    "channels": 1209,
+    "lines": 2104
   },
   "geo_protected_sources": [
     "guovin-ipv6",
