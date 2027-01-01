@@ -1,22 +1,22 @@
 {
-  "updated_at_utc": "2026-12-31T23:31:48Z",
+  "updated_at_utc": "2027-01-01T06:45:05Z",
   "epg_url": "https://irisimg.novelver.xyz/api/epg",
-  "epg_keys": 1001,
+  "epg_keys": 1029,
   "probe_mode": "smart",
   "ipv4": {
-    "channels": 668,
-    "lines": 1419
+    "channels": 663,
+    "lines": 1420
   },
   "ipv6": {
     "channels": 88,
     "lines": 128
   },
   "all": {
-    "channels": 676,
-    "lines": 1463
+    "channels": 671,
+    "lines": 1464
   },
-  "fake_vod_dropped": 38,
-  "placeholder_urls_dropped": 2,
+  "fake_vod_dropped": 37,
+  "placeholder_urls_dropped": 1,
   "url_mismatch_reclassified": 3,
   "url_mismatch_dropped": 0,
   "geo_protected_sources": [
